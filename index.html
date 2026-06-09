@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Windows 10 Calculator Clone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 
+    <div class="calculator">
+        <div class="calc-header">
+            <span class="menu-icon">&#9776;</span>
+            <span class="title">Standard</span>
+        </div>
+
+        <div class="calc-display">
+            <div id="history" class="history-expr"></div>
+            <div id="current-output" class="current-val">0</div>
+        </div>
+
+        <div class="calc-buttons">
+            <button class="btn action-btn" onclick="pressPercent()">%</button>
+            <button class="btn action-btn" onclick="clearEntry()">CE</button>
+            <button class="btn action-btn" onclick="clearAll()">C</button>
+            <button class="btn action-btn" onclick="backspace()">⌫</button>
+
+            <button class="btn action-btn" onclick="pressInstantOp('1/x')"><sup>1</sup>/<sub>x</sub></button>
+            <button class="btn action-btn" onclick="pressInstantOp('sqr')">x²</button>
+            <button class="btn action-btn" onclick="pressInstantOp('sqrt')">√x</button>
+            <button class="btn op-btn" onclick="pressOp('/')">÷</button>
+
+            <button class="btn num-btn" onclick="pressNum('7')">7</button>
+            <button class="btn num-btn" onclick="pressNum('8')">8</button>
+            <button class="btn num-btn" onclick="pressNum('9')">9</button>
+            <button class="btn op-btn" onclick="pressOp('*')">×</button>
+
+            <button class="btn num-btn" onclick="pressNum('4')">4</button>
+            <button class="btn num-btn" onclick="pressNum('5')">5</button>
+            <button class="btn num-btn" onclick="pressNum('6')">6</button>
+            <button class="btn op-btn" onclick="pressOp('-')">-</button>
+
+            <button class="btn num-btn" onclick="pressNum('1')">1</button>
+            <button class="btn num-btn" onclick="pressNum('2')">2</button>
+            <button class="btn num-btn" onclick="pressNum('3')">3</button>
+            <button class="btn op-btn" onclick="pressOp('+')">+</button>
+
+            <button class="btn num-btn" onclick="toggleSign()">+/-</button>
+            <button class="btn num-btn" onclick="pressNum('0')">0</button>
+            <button class="btn num-btn" onclick="pressDot()">.</button>
+            <button class="btn equal-btn" onclick="calculate()">=</button>
+        </div>
+    </div> -->
+
+    <div class="calculator">
+      <div class="cal-header">
+        <span class="menu-icon">&#9776;</span>
+        <span class="menu-title">Standard</span>
+      </div>
+      <div class="cal-display">
+        <div class="history"></div>
+        <div class="currentOutput">0</div>
+      </div>
+      <div class="cal-buttons">
+        <button class="btn action-btn">%</button>
+        <button class="btn action-btn"onclick="clearEntry()">CE</button>
+        <button class="btn action-btn"onclick="clearAll()">C</button>
+        <button class="btn action-btn"onclick="backSpace()">⌫</button>
+
+        <button class="btn action-btn"onclick="pressInstantOp('1/x')"><sup>1</sup>/<sub>x</sub></button>
+        <button class="btn action-btn"onclick="pressInstantOp('sqr')">x²</button>
+        <button class="btn action-btn"onclick="pressInstantOp('sqrt')">√x</button>
+        <button class="btn action-btn" onclick="pressOp('÷')">÷</button>
+
+        <button class="btn num-btn" onclick="pressNum('7')">7</button>
+        <button class="btn num-btn" onclick="pressNum('8')">8</button>
+        <button class="btn num-btn" onclick="pressNum('9')">9</button>
+        <button class="btn op-btn" onclick="pressOp('×')">×</button>
+
+        <button class="btn num-btn" onclick="pressNum('4')">4</button>
+        <button class="btn num-btn" onclick="pressNum('5')">5</button>
+        <button class="btn num-btn" onclick="pressNum('6')">6</button>
+        <button class="btn op-btn" onclick="pressOp('-')">-</button>
+
+        <button class="btn num-btn" onclick="pressNum('1')">1</button>
+        <button class="btn num-btn" onclick="pressNum('2')">2</button>
+        <button class="btn num-btn" onclick="pressNum('3')">3</button>
+        <button class="btn op-btn" onclick="pressOp('+')">+</button>
+
+        <button class="btn num-btn"onclick="toggleSign()">+/-</button>
+        <button class="btn num-btn" onclick="pressNum('0')">0</button>
+        <button class="btn num-btn"onclick="pressDot()">.</button>
+        <button class="btn equal-btn"onclick="calculate()">=</button>
+      </div>
+    </div>
+    <script defer src="./main.js"></script>
+  </body>
+</html>

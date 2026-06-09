@@ -1,0 +1,17 @@
+ Làm 1 cái quiz trả lời này cho anh. Sự khác biệt của khai báo bình thường và arrow function là ở đâu. Parameter và argument khác nhau như thế nào
+khi nào dùng được callback trong arrow function
+và return khi nào dùng, không dùng. Nếu dùng thì dùng ra sao. return 0; có nghĩa là gì, return; có nghĩa là gì
+làm xong trả lời mấy câu hỏi đó ra 1 text cho a nhé
+
+
+1.
+hàm bình thường: gồm tên hàm và đối số,đại diện hàm là tên hàm,phải trả về giá trị return.
+hàm arrow khác ở chỗ đại diện là tên biến,viết ngắn hơn nếu 1 đối số thì không phải () hoặc ít hơn 2 logic thì không cần {}. hàm arrow có điểm yếu là không gọi this được, muốn gọi this phải định nghĩa lại cho nó
+2.
+parameter đối số là giá tri truyền vào hàm thông qua tham số. thường được sử dụng khi gọi hàm và truyền giá trị vào. giá trị gọi bên ngoài đó là đối số
+argument tham số là giá trị của hàm đã khai báo lúc tạo hàm.
+3.
+return nghĩa là trả về,trả về 1 giá trị nào đó,ngắt hàm.
+không bắt buộc phải có return,nếu hàm có giá trị và có tính toán phải bắt buộc return để trả về giá trị. return 0 tức là kết thúc hàm thì trả về 0.
+0 là giá trị tự định nghĩa
+
